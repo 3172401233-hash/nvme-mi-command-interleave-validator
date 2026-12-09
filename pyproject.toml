@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nvme-mi-command-interleave-validator"
+version = "1.0.0"
+description = "Exact-instance NVMe-MI interleaving, reset fencing, idempotent commit, and bounded queue validator."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["nvme_mi*"]
